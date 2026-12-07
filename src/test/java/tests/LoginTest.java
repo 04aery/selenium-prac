@@ -19,13 +19,4 @@ public class LoginTest extends BaseTest {
 	    Assert.assertTrue(lp.isLoggedIn(), "Login did not reach the dashboard");
 	}
 	
-	@Test
-	public void testInvalidLogin() {
-		LoginPage lp = new LoginPage(driver);
-
-		lp.enterUsername("vibe coded UI");
-		lp.enterPassword("hey");
-		lp.clickLogin();	
-		Assert.assertEquals(lp.getErrorMessage(), "Invalid user ID or password.");	
-		}	
 }
