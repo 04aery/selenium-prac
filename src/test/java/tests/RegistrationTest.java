@@ -29,7 +29,6 @@ public class RegistrationTest extends BaseTest {
 		rp.enterLastName("Aery");
 		rp.enterEmail("aeryharshita61@gmail.com");
 		rp.enterPhone("8130880124");
-		rp.enterPhone("8130880124");
 		rp.enterDOB("01122004");
 		rp.enterCountry("India");
 		rp.enterState("Delhi");
@@ -38,8 +37,10 @@ public class RegistrationTest extends BaseTest {
 		rp.enterSkills("Selenium","TestNG","Maven");
 		rp.enterExperience(7);
 		rp.uploadFile("src/test/resources/Harshita_Aery_QA_Engineer.pdf");
-		rp.acceptTerms();
+		rp.enterComment("Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.");
+		
 		rp.clickSubmit();
+		Assert.assertTrue(rp.checkSubmit(), "Successful submit message was not displayed");
 	}
 
 	@Test
